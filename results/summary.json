@@ -1,0 +1,401 @@
+{
+  "qc": {
+    "filas": 64000,
+    "faltantes": 0,
+    "gasto>0 sin conversion": 0,
+    "conversion sin visita": 0,
+    "clientes sin compra previa de hombre ni mujer": 0,
+    "gasto maximo (tope de la fuente)": 499.0
+  },
+  "srm": {
+    "n": {
+      "Control": 21306,
+      "Email Hombre": 21307,
+      "Email Mujer": 21387
+    },
+    "chi2": 0.20253125000000002,
+    "p": 0.9036929575604196
+  },
+  "balance": {
+    "max_abs_smd": 0.01365900039927897,
+    "joint_lr_p": 0.8887533059175549
+  },
+  "power": {
+    "n_arm": 21306,
+    "p0": 0.005726086548390125,
+    "mde_abs_pp": 0.2365380316284738,
+    "mde_rel": 0.4130884673669068,
+    "grid": [
+      {
+        "mejora_absoluta_pp": 0.1,
+        "n_por_brazo": 129344
+      },
+      {
+        "mejora_absoluta_pp": 0.2,
+        "n_por_brazo": 34778
+      },
+      {
+        "mejora_absoluta_pp": 0.3,
+        "n_por_brazo": 16509
+      },
+      {
+        "mejora_absoluta_pp": 0.5,
+        "n_por_brazo": 6673
+      },
+      {
+        "mejora_absoluta_pp": 0.7,
+        "n_por_brazo": 3761
+      }
+    ]
+  },
+  "effects": [
+    {
+      "metrica": "conversion",
+      "comparacion": "Email Hombre vs Control",
+      "tratamiento": 0.01253109306800582,
+      "referencia": 0.005726086548390125,
+      "diferencia": 0.006805006519615695,
+      "ic_inf": 0.005000138215573684,
+      "ic_sup": 0.008609874823657705,
+      "mejora_relativa": 1.188421876286328,
+      "p": 1.5232259897857148e-13,
+      "p_holm": 4.569677969357144e-13
+    },
+    {
+      "metrica": "conversion",
+      "comparacion": "Email Mujer vs Control",
+      "tratamiento": 0.008837144059475383,
+      "referencia": 0.005726086548390125,
+      "diferencia": 0.003111057511085258,
+      "ic_inf": 0.0014986481930026369,
+      "ic_sup": 0.004723466829167879,
+      "mejora_relativa": 0.5433130436982172,
+      "p": 0.00015710512910671603,
+      "p_holm": 0.00031421025821343207
+    },
+    {
+      "metrica": "conversion",
+      "comparacion": "Email Hombre vs Email Mujer",
+      "tratamiento": 0.01253109306800582,
+      "referencia": 0.008837144059475383,
+      "diferencia": 0.003693949008530437,
+      "ic_inf": 0.0017434768970844394,
+      "ic_sup": 0.005644421119976434,
+      "mejora_relativa": 0.4180025790764045,
+      "p": 0.00020515377465679663,
+      "p_holm": 0.00031421025821343207
+    },
+    {
+      "metrica": "visit",
+      "comparacion": "Email Hombre vs Control",
+      "tratamiento": 0.18275684047496127,
+      "referencia": 0.10616727682343002,
+      "diferencia": 0.07658956365153125,
+      "ic_inf": 0.0699533792766632,
+      "ic_sup": 0.08322574802639929,
+      "mejora_relativa": 0.721404616781399,
+      "p": 0.0,
+      "p_holm": 0.0
+    },
+    {
+      "metrica": "visit",
+      "comparacion": "Email Mujer vs Control",
+      "tratamiento": 0.151400383410483,
+      "referencia": 0.10616727682343002,
+      "diferencia": 0.045233106587052985,
+      "ic_inf": 0.038893709324730276,
+      "ic_sup": 0.051572503849375693,
+      "mejora_relativa": 0.4260550702669102,
+      "p": 0.0,
+      "p_holm": 0.0
+    },
+    {
+      "metrica": "visit",
+      "comparacion": "Email Hombre vs Email Mujer",
+      "tratamiento": 0.18275684047496127,
+      "referencia": 0.151400383410483,
+      "diferencia": 0.03135645706447826,
+      "ic_inf": 0.024284941086466935,
+      "ic_sup": 0.038427973042489585,
+      "mejora_relativa": 0.20710949574984452,
+      "p": 0.0,
+      "p_holm": 0.0
+    },
+    {
+      "metrica": "spend",
+      "comparacion": "Email Hombre vs Control",
+      "tratamiento": 1.422616511005773,
+      "referencia": 0.6527893551112361,
+      "diferencia": 0.7698271558945368,
+      "ic_inf": 0.4903908064472017,
+      "ic_sup": 1.0515881245346277,
+      "mejora_relativa": 1.1792887703620063,
+      "p": 1.163814968225482e-07,
+      "p_holm": 3.491444904676446e-07
+    },
+    {
+      "metrica": "spend",
+      "comparacion": "Email Mujer vs Control",
+      "tratamiento": 1.0772015710478329,
+      "referencia": 0.6527893551112361,
+      "diferencia": 0.4244122159365967,
+      "ic_inf": 0.17325214931187857,
+      "ic_sup": 0.6895957750944933,
+      "mejora_relativa": 0.6501518638646863,
+      "p": 0.0011293971023632495,
+      "p_holm": 0.002258794204726499
+    },
+    {
+      "metrica": "spend",
+      "comparacion": "Email Hombre vs Email Mujer",
+      "tratamiento": 1.422616511005773,
+      "referencia": 1.0772015710478329,
+      "diferencia": 0.34541493995794004,
+      "ic_inf": 0.0359446345909969,
+      "ic_sup": 0.6568741639271731,
+      "mejora_relativa": 0.32065952115344803,
+      "p": 0.03046865118529923,
+      "p_holm": 0.03046865118529923
+    }
+  ],
+  "adjusted": [
+    {
+      "metrica": "conversion",
+      "brazo": "Email Hombre",
+      "efecto_sin_ajuste": 0.006805006519615693,
+      "ee_sin_ajuste": 0.0009208727587398214,
+      "efecto_ajustado": 0.00678649375875153,
+      "ee_ajustado": 0.0009199619656455937,
+      "reduccion_varianza": 0.001977130225013335
+    },
+    {
+      "metrica": "conversion",
+      "brazo": "Email Mujer",
+      "efecto_sin_ajuste": 0.003111057511085252,
+      "ee_sin_ajuste": 0.0008226770970686957,
+      "efecto_ajustado": 0.003126108126170904,
+      "ee_ajustado": 0.0008221982698648585,
+      "reduccion_varianza": 0.0011637320604843682
+    },
+    {
+      "metrica": "spend",
+      "brazo": "Email Hombre",
+      "efecto_sin_ajuste": 0.7698271558945362,
+      "ee_sin_ajuste": 0.14524655599342112,
+      "efecto_ajustado": 0.7688101874095761,
+      "ee_ajustado": 0.14512266717789438,
+      "reduccion_varianza": 0.0017051830092720266
+    },
+    {
+      "metrica": "spend",
+      "brazo": "Email Mujer",
+      "efecto_sin_ajuste": 0.424412215936596,
+      "ee_sin_ajuste": 0.13033286189635782,
+      "efecto_ajustado": 0.42754681259640964,
+      "ee_ajustado": 0.13040269726138037,
+      "reduccion_varianza": -0.0010719334127848867
+    }
+  ],
+  "heterogeneity": {
+    "table": [
+      {
+        "metrica": "conversion",
+        "historial": "Solo compr\u00f3 hombre",
+        "brazo": "Email Hombre",
+        "n_brazo": 9558,
+        "efecto": 0.006009617628761718,
+        "ee": 0.00132583499481607,
+        "ic_inf": 0.003410981038922221,
+        "ic_sup": 0.008608254218601216
+      },
+      {
+        "metrica": "conversion",
+        "historial": "Solo compr\u00f3 hombre",
+        "brazo": "Email Mujer",
+        "n_brazo": 9622,
+        "efecto": 0.0006327151381356165,
+        "ee": 0.0010958591706199197,
+        "ic_inf": -0.0015151688362794262,
+        "ic_sup": 0.0027805991125506592
+      },
+      {
+        "metrica": "conversion",
+        "historial": "Solo compr\u00f3 mujer",
+        "brazo": "Email Hombre",
+        "n_brazo": 9568,
+        "efecto": 0.005721965679624732,
+        "ee": 0.001289126181968097,
+        "ic_inf": 0.003195278362967262,
+        "ic_sup": 0.008248652996282203
+      },
+      {
+        "metrica": "conversion",
+        "historial": "Solo compr\u00f3 mujer",
+        "brazo": "Email Mujer",
+        "n_brazo": 9647,
+        "efecto": 0.005114658158926701,
+        "ee": 0.0012613537916768844,
+        "ic_inf": 0.0026424047272400075,
+        "ic_sup": 0.007586911590613395
+      },
+      {
+        "metrica": "conversion",
+        "historial": "Compr\u00f3 ambos",
+        "brazo": "Email Hombre",
+        "n_brazo": 2181,
+        "efecto": 0.014994125201169455,
+        "ee": 0.0038946945978651573,
+        "ic_inf": 0.007360523789353746,
+        "ic_sup": 0.022627726612985163
+      },
+      {
+        "metrica": "conversion",
+        "historial": "Compr\u00f3 ambos",
+        "brazo": "Email Mujer",
+        "n_brazo": 2118,
+        "efecto": 0.005329795222847792,
+        "ee": 0.003332410542701788,
+        "ic_inf": -0.001201729440847712,
+        "ic_sup": 0.011861319886543296
+      },
+      {
+        "metrica": "spend",
+        "historial": "Solo compr\u00f3 hombre",
+        "brazo": "Email Hombre",
+        "n_brazo": 9558,
+        "efecto": 0.682735312299813,
+        "ee": 0.22223022988537258,
+        "ic_inf": 0.24716406172448274,
+        "ic_sup": 1.1183065628751432
+      },
+      {
+        "metrica": "spend",
+        "historial": "Solo compr\u00f3 hombre",
+        "brazo": "Email Mujer",
+        "n_brazo": 9622,
+        "efecto": 0.27835448170778665,
+        "ee": 0.20506311079709888,
+        "ic_inf": -0.12356921545452715,
+        "ic_sup": 0.6802781788701004
+      },
+      {
+        "metrica": "spend",
+        "historial": "Solo compr\u00f3 mujer",
+        "brazo": "Email Hombre",
+        "n_brazo": 9568,
+        "efecto": 0.6157308065834535,
+        "ee": 0.1765608796918219,
+        "ic_inf": 0.2696714823874825,
+        "ic_sup": 0.9617901307794244
+      },
+      {
+        "metrica": "spend",
+        "historial": "Solo compr\u00f3 mujer",
+        "brazo": "Email Mujer",
+        "n_brazo": 9647,
+        "efecto": 0.6316479517709466,
+        "ee": 0.17169419102604813,
+        "ic_inf": 0.2951273373598922,
+        "ic_sup": 0.968168566182001
+      },
+      {
+        "metrica": "spend",
+        "historial": "Compr\u00f3 ambos",
+        "brazo": "Email Hombre",
+        "n_brazo": 2181,
+        "efecto": 1.824986420861755,
+        "ee": 0.6810458464991533,
+        "ic_inf": 0.4901365617234146,
+        "ic_sup": 3.1598362800000954
+      },
+      {
+        "metrica": "spend",
+        "historial": "Compr\u00f3 ambos",
+        "brazo": "Email Mujer",
+        "n_brazo": 2118,
+        "efecto": 0.16188124260971226,
+        "ee": 0.49756959557649416,
+        "ic_inf": -0.8133551647202163,
+        "ic_sup": 1.1371176499396407
+      }
+    ],
+    "interaction_p": {
+      "conversion": 0.007842820064111087,
+      "spend": 0.1416128699725364
+    }
+  },
+  "business": [
+    {
+      "campa\u00f1a": "Email Hombre",
+      "margen": 0.3,
+      "costo_por_1000": 5.0,
+      "ingreso_extra_por_1000": 769.8271558945368,
+      "utilidad_extra_por_1000": 225.94814676836103,
+      "utilidad_ic_inf": 142.1172419341605,
+      "utilidad_ic_sup": 310.4764373603883
+    },
+    {
+      "campa\u00f1a": "Email Hombre",
+      "margen": 0.3,
+      "costo_por_1000": 20.0,
+      "ingreso_extra_por_1000": 769.8271558945368,
+      "utilidad_extra_por_1000": 210.94814676836103,
+      "utilidad_ic_inf": 127.11724193416049,
+      "utilidad_ic_sup": 295.4764373603883
+    },
+    {
+      "campa\u00f1a": "Email Hombre",
+      "margen": 0.5,
+      "costo_por_1000": 5.0,
+      "ingreso_extra_por_1000": 769.8271558945368,
+      "utilidad_extra_por_1000": 379.9135779472684,
+      "utilidad_ic_inf": 240.19540322360083,
+      "utilidad_ic_sup": 520.7940622673138
+    },
+    {
+      "campa\u00f1a": "Email Hombre",
+      "margen": 0.5,
+      "costo_por_1000": 20.0,
+      "ingreso_extra_por_1000": 769.8271558945368,
+      "utilidad_extra_por_1000": 364.9135779472684,
+      "utilidad_ic_inf": 225.19540322360083,
+      "utilidad_ic_sup": 505.79406226731385
+    },
+    {
+      "campa\u00f1a": "Email Mujer",
+      "margen": 0.3,
+      "costo_por_1000": 5.0,
+      "ingreso_extra_por_1000": 424.41221593659674,
+      "utilidad_extra_por_1000": 122.32366478097902,
+      "utilidad_ic_inf": 46.975644793563575,
+      "utilidad_ic_sup": 201.878732528348
+    },
+    {
+      "campa\u00f1a": "Email Mujer",
+      "margen": 0.3,
+      "costo_por_1000": 20.0,
+      "ingreso_extra_por_1000": 424.41221593659674,
+      "utilidad_extra_por_1000": 107.32366478097902,
+      "utilidad_ic_inf": 31.975644793563575,
+      "utilidad_ic_sup": 186.878732528348
+    },
+    {
+      "campa\u00f1a": "Email Mujer",
+      "margen": 0.5,
+      "costo_por_1000": 5.0,
+      "ingreso_extra_por_1000": 424.41221593659674,
+      "utilidad_extra_por_1000": 207.20610796829837,
+      "utilidad_ic_inf": 81.62607465593929,
+      "utilidad_ic_sup": 339.79788754724666
+    },
+    {
+      "campa\u00f1a": "Email Mujer",
+      "margen": 0.5,
+      "costo_por_1000": 20.0,
+      "ingreso_extra_por_1000": 424.41221593659674,
+      "utilidad_extra_por_1000": 192.20610796829837,
+      "utilidad_ic_inf": 66.62607465593929,
+      "utilidad_ic_sup": 324.79788754724666
+    }
+  ]
+}
